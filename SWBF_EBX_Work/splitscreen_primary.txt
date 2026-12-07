@@ -1,0 +1,34 @@
+507dace6-cb98-11e3-aac1-f4c76ec07a4e
+GameModeViewDefinition b840cdef-1d1f-253a-d690-34330e798cb7
+	$::Asset
+		$::DataContainer
+		Name Gameplay/ViewDefinitions/SplitScreenViewDefinition
+	GameModeName SplitScreen
+	ViewDefinitions::array
+		member(0)::PlayerViewDefinition
+			LocalPlayerId LocalPlayerId_0
+			Views::array
+				member(0)::ViewDefinition
+					ViewId LocalPlayerViewId_RootView
+					ViewType ViewType_Custom
+					ScreenIndex 0
+					OffsetX 0.0
+					OffsetY 0.0
+					Width 1.0
+					Height 0.5
+					FovScale 0.25
+					NormalizedSize True
+		member(1)::PlayerViewDefinition
+			LocalPlayerId LocalPlayerId_1
+			Views::array
+				member(0)::ViewDefinition
+					ViewId LocalPlayerViewId_RootView
+					ViewType ViewType_Custom
+					ScreenIndex 0
+					OffsetX 0.0
+					OffsetY 0.5
+					Width 1.0
+					Height 0.5
+					FovScale 0.25
+					NormalizedSize True
+	MaxVariableFps 30.0
